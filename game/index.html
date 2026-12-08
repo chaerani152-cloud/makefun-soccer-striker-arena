@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Striker Arena — 5v5 Soccer</title>
+<style>
+  body { margin: 0; background: #0b1f14; color: #fff; font-family: sans-serif; text-align: center; }
+  #wrap { max-width: 960px; margin: 0 auto; padding: 8px; }
+  canvas { width: 100%; max-width: 960px; background: #2f8f4a; display: block; margin: 0 auto; }
+  button { font-size: 18px; padding: 10px 18px; margin: 4px; cursor: pointer; }
+  #btnStart { font-size: 22px; background: #ffd23f; color: #123524; font-weight: bold; }
+  .menu { background: #123524; padding: 12px; border-radius: 8px; margin: 8px 0; }
+  #joyBase { width: 110px; height: 110px; border-radius: 50%; background: rgba(255,255,255,0.15); position: relative; display: inline-block; margin: 8px; touch-action: none; }
+  #joyKnob { width: 48px; height: 48px; border-radius: 50%; background: #ffd23f; position: absolute; left: 31px; top: 31px; }
+  #endPanel { display: none; background: #123524; padding: 16px; border-radius: 8px; margin: 8px 0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <h1>Striker Arena</h1>
+  <p>5 lawan 5, 2 menit, Biru vs Merah. Rebut bola, oper, dan cetak gol!</p>
+  <div class="menu">
+    <p><b>Cara main — 3 langkah:</b> 1) Dekati bola 2) Bawa atau oper 3) Tembak ke gawang kanan</p>
+    <p>Kesulitan:
+      <button data-diff="Easy">Mudah</button>
+      <button data-diff="Medium">Sedang</button>
+      <button data-diff="Hard">Sulit</button>
+    </p>
+    <p>Formasi:
+      <button data-formation="Menyerang">Menyerang</button>
+      <button data-formation="Seimbang">Seimbang</button>
+      <button data-formation="Bertahan">Bertahan</button>
+    </p>
+    <p>Stadion:
+      <button data-stadium="Siang">Siang</button>
+      <button data-stadium="Senja">Senja</button>
+      <button data-stadium="Malam">Malam</button>
+    </p>
+    <p>Kontrol: WASD / panah gerak, Shift sprint (pakai stamina), Spasi tahan untuk charge lalu lepas untuk tembak, X oper, Tab/Q ganti pemain, klik mouse tembak, P jeda, R mulai ulang.</p>
+    <button id="btnStart">MULAI PERTANDINGAN</button>
+  </div>
+  <canvas id="gameCanvas" width="960" height="600"></canvas>
+  <div>
+    <button id="btnPause">Jeda</button>
+    <button id="btnRestart">Mulai Ulang</button>
+    <button id="btnMute">Bisu: OFF</button>
+  </div>
+  <div>
+    <div id="joyBase"><div id="joyKnob"></div></div>
+    <button id="btnShoot">TEMBAK</button>
+    <button id="btnPass">OPER</button>
+    <button id="btnSwitch">GANTI</button>
+  </div>
+  <div id="endPanel"><p id="endText"></p><button id="btnAgain" onclick="startMatch()">Main Lagi</button></div>
+  <script src="config.js"></script>
+  <script src="model.js"></script>
+  <script src="audio.js"></script>
+  <script src="crowd.js"></script>
+  <script src="particles.js"></script>
+  <script src="hud.js"></script>
+  <script src="actions.js"></script>
+  <script src="ai.js"></script>
+  <script src="update.js"></script>
+  <script src="render.js"></script>
+  <script src="loop.js"></script>
+  <script src="flow.js"></script>
+  <script src="input.js"></script>
+  <script src="main.js"></script>
+</div>
+</body>
+</html>
