@@ -1,3 +1,8 @@
+[![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/chaerani152-cloud/makefun-soccer-striker-arena/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/chaerani152-cloud/makefun-soccer-striker-arena/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+Bounty: https://make.fun/bounty/best-soccer-game-20261207-1600
+
 # ⚽ Striker Arena — Make the best soccer game (make.fun)
 
 ## Bounty
